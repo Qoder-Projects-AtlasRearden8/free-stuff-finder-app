@@ -73,7 +73,7 @@
       "provider": "Google",
       "category": "ai-tools",
       "description": "Google's browser-based AI assistant, handy if you already work inside Google's ecosystem. Use it for research, brainstorming, image ideas, and working with uploaded files.",
-      "freeTierLimits": "Free chat access with daily limits, limited Deep Research, file uploads, and image creation. Some features may not be available in every region.",
+      "freeTierLimits": "Free chat access with usage limits that refresh every five hours until a weekly limit is reached. Heavier features such as Deep Research use it faster.",
       "tags": [
         "AI chat",
         "Research",
@@ -81,7 +81,7 @@
       ],
       "url": "https://gemini.google.com/",
       "region": "Global",
-      "lastVerified": "2026-10-21",
+      "lastVerified": "2026-12-19",
       "caveat": "Model names and feature limits change often. Check which data can be used to improve products before sharing private material."
     },
     {
@@ -98,7 +98,7 @@
       ],
       "url": "https://www.perplexity.ai/",
       "region": "Global",
-      "lastVerified": "2026-10-21",
+      "lastVerified": "2026-12-19",
       "caveat": "Always open the original sources. A tidy summary can still miss important nuance or be wrong."
     },
     {
@@ -175,15 +175,14 @@
       "provider": "Open WebUI community",
       "category": "ai-tools",
       "description": "A polished, self-hosted chat interface for local or hosted AI models. A good fit for a home lab or a privacy-first workspace you control.",
-      "freeTierLimits": "Free and open source. You provide the server, setup, and model access; optional cloud integrations may need accounts of their own.",
+      "freeTierLimits": "Free to use and self-host; the source is public, but the license limits removing Open WebUI branding for larger deployments. You provide the server and models.",
       "tags": [
         "Local AI",
-        "Privacy",
-        "Open source"
+        "Privacy"
       ],
       "url": "https://github.com/open-webui/open-webui",
       "region": "Global",
-      "lastVerified": "2026-10-21",
+      "lastVerified": "2026-12-19",
       "caveat": "Setup is friendlier than it once was, but still not plug-and-play. Secure it properly before exposing it outside your home network."
     },
     {
@@ -285,7 +284,7 @@
       ],
       "url": "https://www.promptingguide.ai/",
       "region": "Global",
-      "lastVerified": "2026-10-22",
+      "lastVerified": "2026-12-19",
       "caveat": "Examples can lag behind the newest models, and no prompt pattern is guaranteed. Test important outputs, check sources, and avoid sharing private material while experimenting."
     },
     {
@@ -353,7 +352,7 @@
       ],
       "url": "https://learn.microsoft.com/training/",
       "region": "Global",
-      "lastVerified": "2026-10-21",
+      "lastVerified": "2026-12-19",
       "caveat": "The catalog is enormous. Follow one path tied to a real project so the learning has somewhere to land."
     },
     {
@@ -379,7 +378,7 @@
       "provider": "eBay",
       "category": "courses",
       "description": "Free seller education and a practical toolkit for reselling on eBay. Learn how listings, shipping, pricing, live selling, and Seller Hub fit together before you source a pile of inventory.",
-      "freeTierLimits": "Seller Center guides and Seller Hub tools are free to use, but you need an eBay seller account and identity or bank verification to list. Selling fees, promoted listings, and Store subscriptions are separate costs.",
+      "freeTierLimits": "Seller Center guides are free. You need an eBay account and a linked payout method to sell. A monthly zero-insertion-fee allowance applies, but final value fees and upgrades cost money.",
       "tags": [
         "Reselling",
         "Small business",
@@ -387,7 +386,7 @@
       ],
       "url": "https://www.ebay.com/sellercenter",
       "region": "Global",
-      "lastVerified": "2026-10-22",
+      "lastVerified": "2026-12-19",
       "caveat": "eBay's own guidance naturally promotes selling on eBay. Fees, category rules, and seller protections vary by marketplace and can change, so check the numbers before buying stock."
     },
     {
@@ -421,7 +420,7 @@
       ],
       "url": "https://skillshop.withgoogle.com/",
       "region": "Global",
-      "lastVerified": "2026-10-21",
+      "lastVerified": "2026-12-19",
       "caveat": "Course material changes with Google's products. Check the date of a lesson before treating it as current."
     },
     {
@@ -514,8 +513,8 @@
       "name": "Wave",
       "provider": "Wave Financial",
       "category": "software",
-      "description": "Free accounting, invoicing, and receipt organization built for small businesses in the US and Canada. A clean way to stop keeping invoices in a pile of screenshots.",
-      "freeTierLimits": "Core accounting, invoicing, and receipt tools are free. Online card and bank payments carry processing fees, and optional add-ons cost extra.",
+      "description": "Free accounting and invoicing built for small businesses in the US and Canada. A clean way to stop keeping invoices in a pile of screenshots.",
+      "freeTierLimits": "Invoices, estimates, bills, and bookkeeping records are free. Receipt scanning needs a paid plan, and online card and bank payments carry processing fees.",
       "tags": [
         "Bookkeeping",
         "Small business",
@@ -523,7 +522,7 @@
       ],
       "url": "https://www.waveapps.com/",
       "region": "United States & Canada",
-      "lastVerified": "2026-10-21",
+      "lastVerified": "2026-12-19",
       "caveat": "Free bookkeeping software is not a tax professional. Confirm the account type fits your business structure and keep backups."
     },
     {
@@ -778,7 +777,7 @@
       ],
       "url": "https://create.microsoft.com/",
       "region": "Global",
-      "lastVerified": "2026-10-22",
+      "lastVerified": "2026-12-19",
       "caveat": "Check whether a template includes stock images or fonts that are licensed for reuse. Save a working copy before editing the original."
     },
     {
@@ -863,7 +862,7 @@
       ],
       "url": "https://www.211.org/",
       "region": "United States",
-      "lastVerified": "2026-10-21",
+      "lastVerified": "2026-12-19",
       "caveat": "211 is not an emergency service. Call 911 if someone is in immediate danger."
     },
     {
@@ -897,7 +896,7 @@
       ],
       "url": "https://www.findhelp.org/",
       "region": "United States",
-      "lastVerified": "2026-10-21",
+      "lastVerified": "2026-12-19",
       "caveat": "Listings can be out of date. Call ahead to confirm hours, documents, and eligibility before making the trip."
     },
     {
