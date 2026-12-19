@@ -2,7 +2,7 @@
   "meta": {
     "title": "Freebie Finder",
     "version": 1,
-    "lastReviewed": "2026-10-22",
+    "lastReviewed": "2026-12-19",
     "coverageNote": "Listings are independently curated, with no paid placements or affiliate links. Free tiers and assistance programs change; confirm current terms with the provider."
   },
   "categories": [
@@ -39,7 +39,7 @@
       "provider": "OpenAI",
       "category": "ai-tools",
       "description": "A forgiving first AI chat. Ask questions, draft a paragraph, tidy up a bio, or talk through a problem in plain English. A good place to learn what prompts do before paying for anything.",
-      "freeTierLimits": "Free chat with limited access to newer models, message caps, and limited file uploads and image creation. Caps can change when demand is high.",
+      "freeTierLimits": "Free plan with unlimited text chats and limited uploads, image creation, voice, and deep research. Abuse guardrails apply.",
       "tags": [
         "AI chat",
         "Writing",
@@ -47,7 +47,7 @@
       ],
       "url": "https://chatgpt.com/",
       "region": "Global",
-      "lastVerified": "2026-10-21",
+      "lastVerified": "2026-12-19",
       "caveat": "Do not paste private health, client, or financial details into a chatbot. Free tiers can have different data-use terms than paid plans."
     },
     {
@@ -56,7 +56,7 @@
       "provider": "Anthropic",
       "category": "ai-tools",
       "description": "A calm workspace for longer writing, document review, and thoughtful back-and-forth. Particularly good at rewriting in your own voice and pulling key points out of a file.",
-      "freeTierLimits": "Free plan with daily message limits and basic file uploads. Limits reset over time and can vary with demand.",
+      "freeTierLimits": "Free plan with limited usage that resets on a rolling five-hour window. There is no fixed message count; long chats and heavier features use it faster.",
       "tags": [
         "AI chat",
         "Writing",
@@ -64,7 +64,7 @@
       ],
       "url": "https://claude.ai/",
       "region": "Global",
-      "lastVerified": "2026-10-21",
+      "lastVerified": "2026-12-19",
       "caveat": "Usage limits can arrive without much warning on busy days. Review the privacy terms before uploading sensitive documents."
     },
     {
@@ -115,7 +115,7 @@
       ],
       "url": "https://aistudio.google.com/",
       "region": "Global",
-      "lastVerified": "2026-10-21",
+      "lastVerified": "2026-12-19",
       "caveat": "Free and paid API tiers can have different data-use terms. Read them before sending private material through an app you build."
     },
     {
@@ -132,7 +132,7 @@
       ],
       "url": "https://github.com/features/copilot",
       "region": "Global",
-      "lastVerified": "2026-10-22",
+      "lastVerified": "2026-12-19",
       "caveat": "Generated code can be wrong, insecure, or a poor fit for your project. Review every change, keep secrets out of prompts, and check your editor's data-sharing settings."
     },
     {
@@ -149,7 +149,7 @@
       ],
       "url": "https://huggingface.co/",
       "region": "Global",
-      "lastVerified": "2026-10-21",
+      "lastVerified": "2026-12-19",
       "caveat": "Many models need serious local hardware. Public demos can sleep, queue, or disappear when a creator removes them."
     },
     {
@@ -166,7 +166,7 @@
       ],
       "url": "https://ollama.com/",
       "region": "Global",
-      "lastVerified": "2026-10-21",
+      "lastVerified": "2026-12-19",
       "caveat": "Small laptops may struggle with larger models. Speed and quality depend heavily on your hardware and chosen model size."
     },
     {
@@ -192,7 +192,7 @@
       "provider": "Goblin Tools",
       "category": "ai-tools",
       "description": "Small, focused helpers for people whose brains have too many tabs open. The magic to-do list breaks a vague task into startable steps, with tone and estimate tools alongside it.",
-      "freeTierLimits": "The core browser tools are free to use without an elaborate setup. Optional paid support exists for heavy use and helping cover running costs.",
+      "freeTierLimits": "The core browser tools are free without an account. Optional Pro accounts add history, sync across devices, and sharing.",
       "tags": [
         "Productivity",
         "Accessibility",
@@ -200,7 +200,7 @@
       ],
       "url": "https://goblin.tools/",
       "region": "Global",
-      "lastVerified": "2026-10-21",
+      "lastVerified": "2026-12-19",
       "caveat": "AI-generated task steps are suggestions, not a judgement of your productivity. Adjust them to fit your actual day."
     },
     {
@@ -217,7 +217,7 @@
       ],
       "url": "https://copilot.microsoft.com/",
       "region": "Global",
-      "lastVerified": "2026-10-22",
+      "lastVerified": "2026-12-19",
       "caveat": "Do not assume Copilot can see every file in your account by default. Check which files and chats you share and review your organization's data rules."
     },
     {
@@ -234,7 +234,7 @@
       ],
       "url": "https://lmstudio.ai/",
       "region": "Global",
-      "lastVerified": "2026-10-22",
+      "lastVerified": "2026-12-19",
       "caveat": "The app is free, but not every model is suitable for commercial use. Check the model license and hardware requirements before relying on one for client work."
     },
     {
@@ -251,7 +251,7 @@
       ],
       "url": "https://www.freecodecamp.org/",
       "region": "Global",
-      "lastVerified": "2026-10-21",
+      "lastVerified": "2026-12-19",
       "caveat": "It is a lot of material. Pick one learning path rather than trying to collect every certificate at once."
     },
     {
@@ -268,7 +268,7 @@
       ],
       "url": "https://www.elementsofai.com/",
       "region": "Global",
-      "lastVerified": "2026-10-21",
+      "lastVerified": "2026-12-19",
       "caveat": "Course availability and credit options can differ by country. You do not need a certificate to benefit from the lessons."
     },
     {
@@ -302,7 +302,7 @@
       ],
       "url": "https://github.com/microsoft/mcp-for-beginners",
       "region": "Global",
-      "lastVerified": "2026-10-22",
+      "lastVerified": "2026-12-19",
       "caveat": "This is developer-oriented and the MCP ecosystem moves quickly. Check the current protocol docs and threat model before connecting a server to real files, accounts, or customer data."
     },
     {
@@ -319,7 +319,7 @@
       ],
       "url": "https://cs50.harvard.edu/x/",
       "region": "Global",
-      "lastVerified": "2026-10-21",
+      "lastVerified": "2026-12-19",
       "caveat": "The problem sets are real work. Budget steady time rather than expecting a passive video course."
     },
     {
@@ -336,8 +336,8 @@
       ],
       "url": "https://www.kaggle.com/learn",
       "region": "Global",
-      "lastVerified": "2026-10-21",
-      "caveat": "Free notebook sessions time out and have memory limits. Save your work before a long break."
+      "lastVerified": "2026-12-19",
+      "caveat": "Several courses are marked Legacy and no longer maintained. Free notebook sessions have time and memory limits, so save your work."
     },
     {
       "id": "microsoft-learn",
@@ -370,7 +370,7 @@
       ],
       "url": "https://academy.hubspot.com/",
       "region": "Global",
-      "lastVerified": "2026-10-21",
+      "lastVerified": "2026-12-19",
       "caveat": "Some lessons naturally point toward HubSpot's products. You can learn the concepts without buying the software."
     },
     {
@@ -404,7 +404,7 @@
       ],
       "url": "https://sell.amazon.com/learn",
       "region": "Global",
-      "lastVerified": "2026-10-21",
+      "lastVerified": "2026-12-19",
       "caveat": "Amazon's own guidance naturally promotes selling on Amazon. Compare fees and try a small test before committing to stock."
     },
     {
@@ -438,7 +438,7 @@
       ],
       "url": "https://ocw.mit.edu/",
       "region": "Global",
-      "lastVerified": "2026-10-22",
+      "lastVerified": "2026-12-19",
       "caveat": "Materials vary by course and publication year. Check the license on a specific page before reusing diagrams or text in your own work."
     },
     {
@@ -455,7 +455,7 @@
       ],
       "url": "https://www.open.edu/openlearn/",
       "region": "Global",
-      "lastVerified": "2026-10-22",
+      "lastVerified": "2026-12-19",
       "caveat": "OpenLearn is not the same as enrolling at the Open University. Check what, if anything, a certificate is worth for your goal."
     },
     {
@@ -472,7 +472,7 @@
       ],
       "url": "https://skillsbuild.org/",
       "region": "Global",
-      "lastVerified": "2026-10-22",
+      "lastVerified": "2026-12-19",
       "caveat": "A digital credential is not a guarantee of a job or an industry certification. Confirm that the course is available through your regional SkillsBuild site."
     },
     {
@@ -489,7 +489,7 @@
       ],
       "url": "https://www.wistechopen.org/open-rn-details",
       "region": "Global",
-      "lastVerified": "2026-10-22",
+      "lastVerified": "2026-12-19",
       "caveat": "Education only: these materials do not replace your program's curriculum, clinical policies, or professional judgement. Confirm current practice with your employer and licensing board."
     },
     {
@@ -506,7 +506,7 @@
       ],
       "url": "https://www.canva.com/",
       "region": "Global",
-      "lastVerified": "2026-10-21",
+      "lastVerified": "2026-12-19",
       "caveat": "A crown or Pro label means the element will cost money to use. Check licenses before selling merchandise that uses stock artwork."
     },
     {
@@ -540,7 +540,7 @@
       ],
       "url": "https://www.notion.com/",
       "region": "Global",
-      "lastVerified": "2026-10-21",
+      "lastVerified": "2026-12-19",
       "caveat": "It is easy to spend more time arranging Notion than doing the work. Do not build a workspace before you have a workflow."
     },
     {
@@ -557,7 +557,7 @@
       ],
       "url": "https://trello.com/",
       "region": "Global",
-      "lastVerified": "2026-10-21",
+      "lastVerified": "2026-12-19",
       "caveat": "Board limits are per workspace, so decide whether you need several separate boards before organizing everything."
     },
     {
@@ -574,7 +574,7 @@
       ],
       "url": "https://www.hubspot.com/products/crm",
       "region": "Global",
-      "lastVerified": "2026-10-21",
+      "lastVerified": "2026-12-19",
       "caveat": "The free product is generous, but the upgrade paths are everywhere. Decide what you need before connecting it to your whole business."
     },
     {
@@ -583,7 +583,7 @@
       "provider": "MailerLite",
       "category": "software",
       "description": "Email newsletters and light automations for authors, makers, and small shops. A sane starting point when you have outgrown copying addresses into a spreadsheet.",
-      "freeTierLimits": "Free plan built around 1,000 subscribers and a monthly send allowance. More subscribers or advanced automation require a paid plan.",
+      "freeTierLimits": "Free plan covers up to 250 subscribers and 2,500 emails per month, with knowledge-base support only. Larger lists need a paid plan.",
       "tags": [
         "Email",
         "Marketing",
@@ -591,7 +591,7 @@
       ],
       "url": "https://www.mailerlite.com/",
       "region": "Global",
-      "lastVerified": "2026-10-21",
+      "lastVerified": "2026-12-19",
       "caveat": "Consent matters more than list size. Check anti-spam rules and never add people who did not agree to hear from you."
     },
     {
@@ -608,7 +608,7 @@
       ],
       "url": "https://kdp.amazon.com/",
       "region": "Global",
-      "lastVerified": "2026-10-21",
+      "lastVerified": "2026-12-19",
       "caveat": "Read the royalty and exclusivity options carefully. Formatting still takes real time even when the upload is free."
     },
     {
@@ -625,7 +625,7 @@
       ],
       "url": "https://github.com/",
       "region": "Global",
-      "lastVerified": "2026-10-21",
+      "lastVerified": "2026-12-19",
       "caveat": "Free repositories are not a secret vault. Never commit API keys, passwords, or customer records, even to a private repo."
     },
     {
@@ -642,7 +642,7 @@
       ],
       "url": "https://www.libreoffice.org/",
       "region": "Global",
-      "lastVerified": "2026-10-21",
+      "lastVerified": "2026-12-19",
       "caveat": "Complex Microsoft Office files can shift formatting. Check important documents after conversion and keep a PDF copy."
     },
     {
@@ -659,7 +659,7 @@
       ],
       "url": "https://www.google.com/business/",
       "region": "Global",
-      "lastVerified": "2026-10-21",
+      "lastVerified": "2026-12-19",
       "caveat": "Verification and eligibility rules vary by business type. Never pay a random caller to 'fix' your profile for you."
     },
     {
@@ -676,7 +676,7 @@
       ],
       "url": "https://joplinapp.org/",
       "region": "Global",
-      "lastVerified": "2026-10-22",
+      "lastVerified": "2026-12-19",
       "caveat": "Back up your notebook before major changes. If you sync with a third-party service, its storage limits and privacy terms still apply."
     },
     {
@@ -693,7 +693,7 @@
       ],
       "url": "https://bitwarden.com/",
       "region": "Global",
-      "lastVerified": "2026-10-22",
+      "lastVerified": "2026-12-19",
       "caveat": "Your master password is the key. Use a long, unique passphrase, keep recovery options current, and avoid entering your vault on shared computers."
     },
     {
@@ -710,7 +710,7 @@
       ],
       "url": "https://www.gimp.org/",
       "region": "Global",
-      "lastVerified": "2026-10-22",
+      "lastVerified": "2026-12-19",
       "caveat": "GIMP's tools do not map exactly to Photoshop. Save an editable project file as well as a flat PDF or PNG before calling a design finished."
     },
     {
@@ -727,7 +727,7 @@
       ],
       "url": "https://www.7-zip.org/",
       "region": "Global",
-      "lastVerified": "2026-10-22",
+      "lastVerified": "2026-12-19",
       "caveat": "Archive formats can preserve sensitive files. Encrypt anything private before sending it and verify the source of unexpected archives before opening them."
     },
     {
@@ -744,7 +744,7 @@
       ],
       "url": "https://lichess.org/",
       "region": "Global",
-      "lastVerified": "2026-10-22",
+      "lastVerified": "2026-12-19",
       "caveat": "Online games follow fair-play rules, including limits on engine assistance. You need an account for some features, and local engine analysis requires a browser or app that can handle it."
     },
     {
@@ -761,7 +761,7 @@
       ],
       "url": "https://ffxivteamcraft.com/",
       "region": "Global",
-      "lastVerified": "2026-10-22",
+      "lastVerified": "2026-12-19",
       "caveat": "This is an unofficial fan tool, not a Square Enix product. Game expansions and subscriptions are sold separately, and recipe or item data can lag behind a new patch."
     },
     {
@@ -795,7 +795,7 @@
       ],
       "url": "https://www.avery.com/templates",
       "region": "United States",
-      "lastVerified": "2026-10-22",
+      "lastVerified": "2026-12-19",
       "caveat": "Downloading a design is not the same as a print-perfect test. Print one sheet on plain paper, hold it against the label sheet, and check alignment before a full run."
     },
     {
@@ -812,7 +812,7 @@
       ],
       "url": "https://www.vertex42.com/",
       "region": "Global",
-      "lastVerified": "2026-10-22",
+      "lastVerified": "2026-12-19",
       "caveat": "Check the terms before using a template in a paid or client-facing product. Review formulas and tax categories with a qualified professional for your situation."
     },
     {
@@ -829,7 +829,7 @@
       ],
       "url": "https://www.printablepaper.net/",
       "region": "Global",
-      "lastVerified": "2026-10-22",
+      "lastVerified": "2026-12-19",
       "caveat": "Print a test page at 100% scale; browser 'fit to page' settings can shrink the grid and throw off measurements. Check paper and ink costs before printing a stack."
     },
     {
@@ -844,9 +844,9 @@
         "Planning",
         "Free templates"
       ],
-      "url": "https://www.timeanddate.com/calendar/printable.html",
+      "url": "https://www.timeanddate.com/calendar/create.html",
       "region": "Global",
-      "lastVerified": "2026-10-22",
+      "lastVerified": "2026-12-19",
       "caveat": "Download the current year's file after any changes; dates and holiday options vary by country. Review the site's terms before selling or redistributing the files."
     },
     {
@@ -880,7 +880,7 @@
       ],
       "url": "https://www.in211.org/",
       "region": "Indiana, USA",
-      "lastVerified": "2026-10-21",
+      "lastVerified": "2026-12-19",
       "caveat": "Eligibility is set by each program, not by 211. Confirm hours and documents with the organization before going in."
     },
     {
@@ -914,7 +914,7 @@
       ],
       "url": "https://www.usa.gov/benefit-finder",
       "region": "United States",
-      "lastVerified": "2026-10-21",
+      "lastVerified": "2026-12-19",
       "caveat": "A match is not an approval. Confirm eligibility and deadlines with the government agency before relying on a benefit."
     },
     {
@@ -931,7 +931,7 @@
       ],
       "url": "https://www.score.org/",
       "region": "United States",
-      "lastVerified": "2026-10-21",
+      "lastVerified": "2026-12-19",
       "caveat": "Mentors are volunteers, not a substitute for a lawyer or accountant. Verify specific legal and tax advice independently."
     },
     {
@@ -948,7 +948,7 @@
       ],
       "url": "https://isbdc.org/",
       "region": "Indiana, USA",
-      "lastVerified": "2026-10-21",
+      "lastVerified": "2026-12-19",
       "caveat": "Services and appointment availability vary by regional center. Ask what free support is included before agreeing to any paid program."
     },
     {
@@ -965,8 +965,8 @@
       ],
       "url": "https://www.irs.gov/freefile",
       "region": "United States",
-      "lastVerified": "2026-10-21",
-      "caveat": "Income limits are updated each tax year. Check the official IRS page for the current threshold and state-return rules."
+      "lastVerified": "2026-12-19",
+      "caveat": "IRS Free File is closed until January 2027. Guided software has an income limit ($95,000 AGI last season), so check the current figure and state-return rules."
     },
     {
       "id": "feeding-america",
@@ -982,7 +982,7 @@
       ],
       "url": "https://www.feedingamerica.org/find-your-local-foodbank",
       "region": "United States",
-      "lastVerified": "2026-10-21",
+      "lastVerified": "2026-12-19",
       "caveat": "A listing does not guarantee open hours or same-day service. Call ahead when possible."
     },
     {
@@ -999,7 +999,7 @@
       ],
       "url": "https://benefitscheckup.org/",
       "region": "United States",
-      "lastVerified": "2026-10-21",
+      "lastVerified": "2026-12-19",
       "caveat": "This is a screening tool, not a guarantee. Ask the listed agency about required documents and deadlines."
     },
     {
@@ -1016,7 +1016,7 @@
       ],
       "url": "https://www.acf.hhs.gov/ocs/low-income-home-energy-assistance-program-liheap",
       "region": "United States",
-      "lastVerified": "2026-10-22",
+      "lastVerified": "2026-12-19",
       "caveat": "This is a government benefit program, not financial or legal advice. Find your state's application process through the official LIHEAP page and confirm which documents are needed."
     }
   ]
